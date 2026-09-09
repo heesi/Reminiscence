@@ -1,0 +1,26 @@
+server:
+  port: 8080
+
+spring:
+  servlet:
+    multipart:
+      max-file-size: 20MB
+      max-request-size: 22MB
+  jackson:
+    property-naming-strategy: SNAKE_CASE
+
+reminiscence:
+  model:
+    base-url: http://127.0.0.1:8000
+    connect-timeout: 10s
+    read-timeout: 30m
+    gpu-id: "0"
+  storage:
+    tmp-dir: ./data/tmp
+    ttl-hours: 24
+  upload:
+    max-size-bytes: 20971520
+    allowed-content-types:
+      - image/jpeg
+      - image/png
+      - image/webp

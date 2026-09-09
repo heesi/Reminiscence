@@ -1,0 +1,25 @@
+# 推理依赖 — PyTorch 请按 CUDA 版本单独安装，见 model/README.md
+
+fastapi>=0.100.0
+uvicorn[standard]>=0.23.0
+pydantic>=2.0
+
+torch
+torchvision
+# Windows：Pillow 12.x 与 torch 2.6 同进程加载 torchvision 时可能 DLL 失败，见 train/README.md
+pillow>=10.0.0,<11.0.0
+dlib
+opencv-python
+scikit-image
+scipy
+einops
+PyYAML
+easydict
+dill
+
+# 开发 / 测试
+pytest>=7.0
+httpx>=0.24.0
+
+# 训练评估（eval_*.py、训练曲线）
+matplotlib>=3.7

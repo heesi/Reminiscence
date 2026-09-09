@@ -1,0 +1,1 @@
+"""Face blend stage."""
